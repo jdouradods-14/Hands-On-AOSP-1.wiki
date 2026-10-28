@@ -54,4 +54,4 @@ A T05 implementa a interface e a lógica de entrada da Tela Soma, integrando-as 
 
 **Limitação:** a Tela Soma é demonstrativa e não constitui uma credencial de segurança real, conforme descrito na página 3 da documentação.
 
-<img width="1245" height="2560" alt="image" src="https://github.com/user-attachments/assets/047dcaf9-4901-4329-9297-dad39ca8e78b" />
+<img width="1000" height="2000" alt="image" src="https://github.com/user-attachments/assets/047dcaf9-4901-4329-9297-dad39ca8e78b" />
