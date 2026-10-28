@@ -77,4 +77,5 @@
 <li>Ela substitui apenas o “Deslizar”. Com PIN, padrão ou senha, não aparece.</li>
 <li>Ela vale apenas para o usuário atual do aparelho. Não foi testada com vários usuários.</li>
 
+
 https://github.com/user-attachments/assets/9817336b-eed1-4ebb-846f-9225b161803a
