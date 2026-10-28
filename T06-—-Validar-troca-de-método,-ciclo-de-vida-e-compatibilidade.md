@@ -17,3 +17,7 @@ Reinício: com a Tela Soma ativa, reiniciar o aparelho. Esperado: depois do boot
 Apagar/acender após erro: errar a soma, apagar e acender a tela. Esperado: aparecem novos números e o aparelho continua bloqueado.
 Mudança com a tela de bloqueio visível: ligar ou desligar a Tela Soma enquanto a tela de bloqueio está aberta. Esperado: o comportamento muda na hora, sem precisar reiniciar o sistema.
 
+https://github.com/user-attachments/assets/83007d38-a5f8-4f0c-9119-6ad26f67f135
+
+
+
