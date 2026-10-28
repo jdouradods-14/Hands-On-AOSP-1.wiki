@@ -1,4 +1,4 @@
-Etapa: Opcao de troca de senha disponibilizada para o usuário (Tela soma).
+Etapa: Opção de troca de senha disponibilizada para o usuário (Tela Soma).
 
 Objetivo: permitir que o usuário escolha a modalidade que deseja para operar o modo de verificacão.
 
