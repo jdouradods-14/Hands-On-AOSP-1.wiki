@@ -69,13 +69,12 @@
 <ul dir="ltr">
 <li>Código-fonte do AOSP Android 14, em especial as telas de PIN e SIM PUK do Keyguard, que serviram de modelo para a View e o Controller da Tela Soma.</li>
 <li>Tratamento da opção “Deslizar” no Settings, adaptado para a nova opção.</li>
-<li>[Adicionar aqui os links da documentação oficial, tutoriais, fóruns e ferramentas de IA usados.]</li>
 </ul>
 <p dir="ltr"><strong>7. Limitações</strong></p>
 <ul dir="ltr">
 <li>A Tela Soma não é um mecanismo de segurança: os números ficam visíveis e qualquer pessoa resolve a conta.</li>
 <li>Ela substitui apenas o “Deslizar”. Com PIN, padrão ou senha, não aparece.</li>
 <li>Ela vale apenas para o usuário atual do aparelho. Não foi testada com vários usuários.</li>
-
+</ul>
 
 https://github.com/user-attachments/assets/9817336b-eed1-4ebb-846f-9225b161803a
